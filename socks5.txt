@@ -1,8 +1,10 @@
 https://t.me/socks?server=216.132.114.27&port=62000&user=JzufiJ62&pass=75bPoRcB
+https://t.me/socks?server=47.243.225.10&port=8888&user=123&pass=123
 https://t.me/socks?server=64.227.104.105&port=1080&user=admin&pass=admin
 https://t.me/socks?server=69.55.49.177&port=38182&user=Ok5vbmU%3D
-https://t.me/socks?server=47.243.225.10&port=8888&user=123&pass=123
 https://t.me/socks?server=8.216.5.89&port=8888&user=123456&pass=654321
 https://t.me/socks?server=59.11.209.162&port=1080
 https://t.me/socks?server=47.243.173.50&port=11211&user=111&pass=111
 https://t.me/socks?server=47.76.186.28&port=11408&user=111&pass=111
+https://t.me/socks?server=8.218.48.35&port=8099
+https://t.me/socks?server=45.158.169.36&port=8443
