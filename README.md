@@ -10,7 +10,7 @@ Working proxies for Telegram, **verified with a real connection to Telegram** an
 - [WEB proxies for Telegram Desktop](https://tgproxy.pink/en/web/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=web).
 - [How the checks work](https://tgproxy.pink/en/about/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=methodology) and [latest shortlist with check history](https://tgproxy.pink/proxy-list.json?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=json).
 
-_Updated 2026-12-07 21:50 UTC · 500 proxies from 18 countries · ping measured from Moscow_
+_Updated 2026-12-07 22:07 UTC · 500 proxies from 18 countries · ping measured from Moscow_
 
 ## How to connect
 
