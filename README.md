@@ -12,7 +12,7 @@ Working proxies for Telegram, **verified with a real connection to Telegram** an
 - [WEB proxies for Telegram Desktop](https://tgproxy.pink/en/web/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=web).
 - [How the checks work](https://tgproxy.pink/en/about/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=methodology) and [latest shortlist with check history](https://tgproxy.pink/proxy-list.json?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=json).
 
-_Updated 2026-12-10 15:08 UTC · 500 proxies from 15 countries · ping measured from Moscow_
+_Updated 2026-12-10 16:08 UTC · 500 proxies from 15 countries · ping measured from Moscow_
 
 ## How to connect
 
@@ -24,106 +24,106 @@ _Updated 2026-12-10 15:08 UTC · 500 proxies from 15 countries · ping measured 
 
 | Country | Type | Ping | Checked (UTC) | Link |
 |---|---|---|---|---|
-| 🇷🇺 Russia | MTProto · Fake TLS | 181 ms | 14:37 | [Connect](https://t.me/proxy?server=portfolio.hrscp.net&port=8443&secret=ee07955a5d55074ab555484463a3f2ceca706f7274666f6c696f2e68727363702e6e6574) |
-| 🇳🇱 Netherlands | MTProto | 55 ms | 14:38 | [Connect](https://t.me/proxy?server=51.158.202.129&port=443&secret=dd083fe0c452e2407d835537872f097c54) |
-| 🇳🇱 Netherlands | MTProto | 61 ms | 14:36 | [Connect](https://t.me/proxy?server=51.158.201.116&port=443&secret=083fe0c452e2407d835537872f097c54) |
-| 🇳🇱 Netherlands | MTProto | 53 ms | 14:32 | [Connect](https://t.me/proxy?server=51.158.202.65&port=443&secret=083fe0c452e2407d835537872f097c54) |
-| 🇳🇱 Netherlands | MTProto | 81 ms | 14:35 | [Connect](https://t.me/proxy?server=51.158.201.116&port=443&secret=dd083fe0c452e2407d835537872f097c54) |
-| 🇷🇺 Russia | MTProto · Fake TLS | 98 ms | 14:35 | [Connect](https://t.me/proxy?server=video.files-converter.sbs&port=443&secret=eecc6c38cca0e0e5c7ff707b294da56601766964656f2e66696c65732d636f6e7665727465722e736273) |
-| 🇳🇱 Netherlands | MTProto · Fake TLS | 128 ms | 14:34 | [Connect](https://t.me/proxy?server=ams2.tlgfast.com&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d) |
-| 🇳🇱 Netherlands | MTProto | 49 ms | 14:38 | [Connect](https://t.me/proxy?server=72.56.94.135&port=9443&secret=58737358dee675be48618b79ece66f8c) |
-| 🇷🇺 Russia | MTProto · Fake TLS | 101 ms | 14:38 | [Connect](https://t.me/proxy?server=5.42.114.210&port=443&secret=ee853c6d9722a3789f8533cd9dd0baec1b7777772e617669746f2e7275) |
-| 🇧🇩 Bangladesh | MTProto · Fake TLS | 131 ms | 14:35 | [Connect](https://t.me/proxy?server=cdn.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665) |
-| 🇳🇱 Netherlands | MTProto | 55 ms | 14:38 | [Connect](https://t.me/proxy?server=51.158.202.129&port=443&secret=083fe0c452e2407d835537872f097c54) |
-| 🇫🇷 France | MTProto | 65 ms | 14:38 | [Connect](https://t.me/proxy?server=212.47.236.50&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e) |
-| 🇳🇱 Netherlands | MTProto | 56 ms | 14:38 | [Connect](https://t.me/proxy?server=51.158.201.123&port=443&secret=083fe0c452e2407d835537872f097c54) |
-| 🇳🇱 Netherlands | MTProto | 46 ms | 14:34 | [Connect](https://t.me/proxy?server=89.19.217.206&port=443&secret=44f63df50ec68c8fa7d7ea1347ef6ea4) |
-| 🇳🇱 Netherlands | MTProto | 72 ms | 14:39 | [Connect](https://t.me/proxy?server=51.158.187.113&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e) |
-| 🇳🇱 Netherlands | MTProto | 44 ms | 14:38 | [Connect](https://t.me/proxy?server=tg4.quki-hub.com&port=9443&secret=dd58737358dee675be48618b79ece66f8c) |
-| 🇳🇱 Netherlands | MTProto | 47 ms | 14:34 | [Connect](https://t.me/proxy?server=tg4.quki-hub.com&port=9443&secret=58737358dee675be48618b79ece66f8c) |
-| 🇺🇸 United States | MTProto | 78 ms | 14:39 | [Connect](https://t.me/proxy?server=172.65.172.190&port=8443&secret=79e344818749bd7ac519130220c25d09) |
-| 🇫🇷 France | MTProto | 69 ms | 14:57 | [Connect](https://t.me/proxy?server=free.tprox.net&port=443&secret=dd583de2881533667b60a718e9bf8049e9) |
-| 🇵🇱 Poland | MTProto | 75 ms | 14:39 | [Connect](https://t.me/proxy?server=tg.creds.vip&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e) |
-| 🇩🇪 Germany | MTProto | 58 ms | 14:34 | [Connect](https://t.me/proxy?server=64.226.89.190&port=8443&secret=7d2fae0d95baef4baf5ce6b747ed3954) |
-| 🇳🇱 Netherlands | MTProto · Fake TLS | 124 ms | 14:35 | [Connect](https://t.me/proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 143 ms | 14:39 | [Connect](https://t.me/proxy?server=95.85.229.133&port=8443&secret=ee41e92aedf3d52bd47aa08c1c8faedc3e7777772e796f74612e7275) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 127 ms | 14:38 | [Connect](https://t.me/proxy?server=this-is.fastnet-vpn.xyz&port=4443&secret=ee466f3ef394f7c682a47b604deda898ea746869732d69732e666173746e65742d76706e2e78797a) |
-| 🇩🇪 Germany | MTProto · Fake TLS | 146 ms | 14:39 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.cc&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
-| 🇳🇱 Netherlands | MTProto · Fake TLS | 148 ms | 14:38 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363) |
-| 🇺🇦 Ukraine | MTProto · Fake TLS | 255 ms | 14:39 | [Connect](https://t.me/proxy?server=tolera44.copperwren.click&port=8443&secret=ee24c8636b7e946779a023ee708370719b64726976652e676f6f676c652e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 170 ms | 14:39 | [Connect](https://t.me/proxy?server=harborwinter.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94686172626f7277696e7465722e7061706572746561706f742e636f6d) |
-| 🇩🇪 Germany | MTProto · Fake TLS | 196 ms | 14:39 | [Connect](https://t.me/proxy?server=cosmo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f706574726f766963682e7275) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 174 ms | 14:38 | [Connect](https://t.me/proxy?server=quartz.sorrelbay.xyz&port=8443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4786170692e6f7a6f6e2e7275) |
-| 🇺🇸 United States | MTProto · Fake TLS | 275 ms | 14:39 | [Connect](https://t.me/proxy?server=echo.mossharbor.xyz&port=8443&secret=eeb7008fec0a543bd06ecf04d350c23a8a64726976652e676f6f676c652e636f6d) |
-| 🇩🇪 Germany | MTProto · Fake TLS | 143 ms | 14:38 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
-| 🇳🇱 Netherlands | MTProto · Fake TLS | 153 ms | 14:45 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c6172652e79617a7a616562616c73796164656c617470726f78792e6363) |
-| 🇮🇱 Israel | MTProto · Fake TLS | 244 ms | 14:45 | [Connect](https://t.me/proxy?server=sage.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94736167652e7061706572746561706f742e636f6d) |
-| 🇳🇱 Netherlands | MTProto · Fake TLS | 142 ms | 14:45 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363) |
-| 🇺🇸 United States | MTProto | 88 ms | 14:45 | [Connect](https://t.me/proxy?server=172.65.117.217&port=25565&secret=79e344818749bd7ac519130220c25d09) |
-| 🇺🇸 United States | MTProto · Fake TLS | 367 ms | 14:39 | [Connect](https://t.me/proxy?server=ec2-3-149-86-139.us-east-2.compute.amazonaws.com&port=8443&secret=ee7f19d4230173736615aca50d4a67aeaa7370656564746573742e6e6574) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 247 ms | 14:57 | [Connect](https://t.me/proxy?server=vega.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94766567612e7061706572746561706f742e636f6d) |
-| 🇳🇱 Netherlands | MTProto · Fake TLS | 159 ms | 14:45 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c6170726f78792e6363) |
-| 🇷🇺 Russia | MTProto · Fake TLS | 109 ms | 14:45 | [Connect](https://t.me/proxy?server=45.159.210.88&port=8443&secret=ee249ff03ce9d855dcbadbbd17e7fba3a879616e6465782e7275) |
-| 🇷🇺 Russia | MTProto · Fake TLS | 343 ms | 14:57 | [Connect](https://t.me/proxy?server=82.202.238.110&port=443&secret=eef006c9ff8ab93b0505b6179c8d4dba1079616e6465782e7275) |
-| 🇮🇱 Israel | MTProto · Fake TLS | 276 ms | 14:57 | [Connect](https://t.me/proxy?server=delta.ashwren.xyz&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f71656f7a6f6e2e7275) |
-| 🇩🇪 Germany | MTProto · Fake TLS | 245 ms | 14:57 | [Connect](https://t.me/proxy?server=jasper.lanternmoss.top&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
-| 🇺🇸 United States | MTProto · Fake TLS | 249 ms | 14:57 | [Connect](https://t.me/proxy?server=shield1.lanternmoss.top&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 247 ms | 14:57 | [Connect](https://t.me/proxy?server=raven.ashwren.xyz&port=8443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac706574726f766963682e7275) |
-| 🇺🇸 United States | MTProto · Fake TLS | 377 ms | 14:35 | [Connect](https://t.me/proxy?server=3.149.86.139&port=8443&secret=ee7f19d4230173736615aca50d4a67aeaa7370656564746573742e6e6574) |
-| 🇩🇪 Germany | MTProto · Fake TLS | 177 ms | 14:57 | [Connect](https://t.me/proxy?server=2.31.216.173&port=2525&secret=ee2e93e3cff9cc36c0d735b6a42495020a7777772e636c6f7564666c6172652e636f6d) |
-| 🇮🇱 Israel | MTProto · Fake TLS | 222 ms | 14:57 | [Connect](https://t.me/proxy?server=orbit.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f726269742e7061706572746561706f742e636f6d) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 292 ms | 14:35 | [Connect](https://t.me/proxy?server=apollo.lanternmoss.top&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
-| 🇺🇸 United States | MTProto · Fake TLS | 253 ms | 14:31 | [Connect](https://t.me/proxy?server=pony78.ashwren.xyz&port=8443&secret=ee779e9f58a7841578350dfd6d464f46206f7a6f6e2e7275) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 214 ms | 14:34 | [Connect](https://t.me/proxy?server=crystal.lanternmoss.top&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
-| 🇺🇸 United States | MTProto · Fake TLS | 248 ms | 14:31 | [Connect](https://t.me/proxy?server=nymika69.mosswren.vip&port=8443&secret=ee219dc1aaf0a73a3838af26cd2f6245ee64726976652e676f6f676c652e636f6d) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 273 ms | 14:31 | [Connect](https://t.me/proxy?server=topaz.driftquill.click&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
-| 🇺🇦 Ukraine | MTProto · Fake TLS | 343 ms | 14:33 | [Connect](https://t.me/proxy?server=light.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c696768742e76656c76657477696e646f772e6363) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 207 ms | 14:33 | [Connect](https://t.me/proxy?server=poneny87.sorrelbay.xyz&port=8443&secret=eed9f17e3daed2eba291d36ea30d9aded8786170692e6f7a6f6e2e7275) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 229 ms | 14:33 | [Connect](https://t.me/proxy?server=apollo.hollowfern.sbs&port=8443&secret=ee3af44f54fb6bb24e664d38ffb1a7811964726976652e676f6f676c652e636f6d) |
-| 🇺🇦 Ukraine | MTProto · Fake TLS | 208 ms | 14:31 | [Connect](https://t.me/proxy?server=light.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 220 ms | 14:31 | [Connect](https://t.me/proxy?server=rocket.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94726f636b65742e7061706572746561706f742e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 175 ms | 14:31 | [Connect](https://t.me/proxy?server=ion.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94696f6e2e7061706572746561706f742e636f6d) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 214 ms | 14:33 | [Connect](https://t.me/proxy?server=titan.driftquill.click&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d) |
-| 🇺🇸 United States | MTProto · Fake TLS | 197 ms | 14:33 | [Connect](https://t.me/proxy?server=shield2.velvetoak.work&port=8443&secret=ee3af44f54fb6bb24e664d38ffb1a7811964726976652e676f6f676c652e636f6d) |
-| 🇮🇱 Israel | MTProto · Fake TLS | 207 ms | 14:33 | [Connect](https://t.me/proxy?server=lunar.velvetoak.work&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b307777772e676f6f676c652e636f6d) |
-| 🇷🇺 Russia | MTProto · Fake TLS | 359 ms | 14:31 | [Connect](https://t.me/proxy?server=git.zhaopn.xyz&port=443&secret=ee22b3c977c97a3a27c585479d4952c0646769742e7a68616f706e2e78797a) |
-| 🇮🇱 Israel | MTProto · Fake TLS | 240 ms | 14:31 | [Connect](https://t.me/proxy?server=windraven.kelpmoor.xyz&port=8443&secret=ee827bb7e0257a090d747ba7dde413ab0562726f777365722e79616e6465782e7275) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 236 ms | 14:33 | [Connect](https://t.me/proxy?server=volt.velvetoak.work&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
-| 🇺🇸 United States | MTProto · Fake TLS | 259 ms | 14:34 | [Connect](https://t.me/proxy?server=noble.birchquay.xyz&port=8443&secret=ee1c0302da542b3dbfa43927dfa654feaf786170692e6f7a6f6e2e7275) |
-| 🇳🇱 Netherlands | MTProto · Fake TLS | 136 ms | 14:34 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e636f2e756b) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 220 ms | 14:31 | [Connect](https://t.me/proxy?server=stone.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473746f6e652e7061706572746561706f742e636f6d) |
-| 🇳🇱 Netherlands | MTProto · Fake TLS | 177 ms | 14:31 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e63) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 239 ms | 14:31 | [Connect](https://t.me/proxy?server=bolt.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94626f6c742e7061706572746561706f742e636f6d) |
-| 🇺🇸 United States | MTProto · Fake TLS | 236 ms | 14:33 | [Connect](https://t.me/proxy?server=fresh.velvetoak.work&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 201 ms | 14:31 | [Connect](https://t.me/proxy?server=vector2.driftquill.click&port=8443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275) |
-| 🇳🇱 Netherlands | MTProto | 65 ms | 14:32 | [Connect](https://t.me/proxy?server=ams1.tlgfast.com&port=443&secret=083fe0c452e2407d835537872f097c54) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 237 ms | 14:45 | [Connect](https://t.me/proxy?server=bamboo.heronglade.space&port=443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 255 ms | 14:34 | [Connect](https://t.me/proxy?server=marble9.larchmere.xyz&port=8443&secret=eeb7008fec0a543bd06ecf04d350c23a8a64726976652e676f6f676c652e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 333 ms | 14:34 | [Connect](https://t.me/proxy?server=stone.driftquill.click&port=443&secret=ee3af44f54fb6bb24e664d38ffb1a78119786170692e6f7a6f6e2e7275) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 230 ms | 14:34 | [Connect](https://t.me/proxy?server=granite.hollowfern.sbs&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b307777772e676f6f676c652e636f6d) |
-| 🇺🇦 Ukraine | MTProto · Fake TLS | 209 ms | 14:33 | [Connect](https://t.me/proxy?server=valley.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9476616c6c65792e7061706572746561706f742e636f6d) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 225 ms | 14:31 | [Connect](https://t.me/proxy?server=grid.driftquill.click&port=8443&secret=ee3af44f54fb6bb24e664d38ffb1a7811964726976652e676f6f676c652e636f6d) |
-| 🇮🇱 Israel | MTProto · Fake TLS | 195 ms | 14:32 | [Connect](https://t.me/proxy?server=birch.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9462697263682e7061706572746561706f742e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 183 ms | 14:33 | [Connect](https://t.me/proxy?server=glacier.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94676c61636965722e7061706572746561706f742e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 256 ms | 14:39 | [Connect](https://t.me/proxy?server=cedarfig.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9463656461726669672e76656c76657477696e646f772e6363) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 188 ms | 14:39 | [Connect](https://t.me/proxy?server=kavilo33.sorrelbay.xyz&port=8443&secret=ee71184e2ac505ed5840dd5a00da3318f3786170692e6f7a6f6e2e7275) |
-| 🇺🇸 United States | MTProto · Fake TLS | 208 ms | 14:33 | [Connect](https://t.me/proxy?server=pearl.lanternmoss.top&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275) |
-| 🇩🇪 Germany | MTProto · Fake TLS | 219 ms | 14:33 | [Connect](https://t.me/proxy?server=vista.hollowfern.sbs&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 247 ms | 14:31 | [Connect](https://t.me/proxy?server=hawk.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946861776b2e7061706572746561706f742e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 160 ms | 14:31 | [Connect](https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 231 ms | 14:33 | [Connect](https://t.me/proxy?server=jet.driftquill.click&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
-| 🇷🇺 Russia | MTProto · Fake TLS | 152 ms | 14:36 | [Connect](https://t.me/proxy?server=194.67.65.203&port=443&secret=ee0c928886ffbc1501abee382d6e9306fc74672e6465767374616b652e7370616365) |
-| 🇩🇪 Germany | MTProto · Fake TLS | 208 ms | 14:33 | [Connect](https://t.me/proxy?server=swift.lite64.click&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b307777772e676f6f676c652e636f6d) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 228 ms | 14:34 | [Connect](https://t.me/proxy?server=cobalt.lite64.top&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b307777772e676f6f676c652e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 203 ms | 14:33 | [Connect](https://t.me/proxy?server=alpha.hollowfern.sbs&port=8443&secret=eecb51da7ba45c88525a2598d2f5f53a5f786170692e6f7a6f6e2e7275) |
-| 🇺🇸 United States | MTProto · Fake TLS | 237 ms | 14:34 | [Connect](https://t.me/proxy?server=sage.copperwren.click&port=8443&secret=ee6e1557d9ae190a4e74ab4084d9cffd2264726976652e676f6f676c652e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 250 ms | 14:34 | [Connect](https://t.me/proxy?server=gladesail.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275) |
-| 🇺🇦 Ukraine | MTProto · Fake TLS | 203 ms | 14:33 | [Connect](https://t.me/proxy?server=ruby.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94727562792e76656c76657477696e646f772e6363) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 197 ms | 14:33 | [Connect](https://t.me/proxy?server=ion.lanternmoss.top&port=8443&secret=ee3af44f54fb6bb24e664d38ffb1a7811964726976652e676f6f676c652e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 300 ms | 14:31 | [Connect](https://t.me/proxy?server=lotus.heronglade.space&port=8443&secret=ee69ddd419c3b2269c2959013a2265f734786170692e6f7a6f6e2e7275) |
-| 🇫🇮 Finland | MTProto · Fake TLS | 247 ms | 14:33 | [Connect](https://t.me/proxy?server=maplecherry.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 222 ms | 14:33 | [Connect](https://t.me/proxy?server=stack.driftquill.click&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d) |
-| 🇵🇱 Poland | MTProto · Fake TLS | 199 ms | 14:34 | [Connect](https://t.me/proxy?server=zenith.lite64.click&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275) |
+| 🇷🇺 Russia | MTProto · Fake TLS | 175 ms | 15:43 | [Connect](https://t.me/proxy?server=portfolio.hrscp.net&port=8443&secret=ee07955a5d55074ab555484463a3f2ceca706f7274666f6c696f2e68727363702e6e6574) |
+| 🇳🇱 Netherlands | MTProto | 57 ms | 15:44 | [Connect](https://t.me/proxy?server=51.158.202.129&port=443&secret=dd083fe0c452e2407d835537872f097c54) |
+| 🇳🇱 Netherlands | MTProto | 67 ms | 15:42 | [Connect](https://t.me/proxy?server=51.158.201.116&port=443&secret=083fe0c452e2407d835537872f097c54) |
+| 🇳🇱 Netherlands | MTProto | 54 ms | 15:38 | [Connect](https://t.me/proxy?server=51.158.202.65&port=443&secret=083fe0c452e2407d835537872f097c54) |
+| 🇳🇱 Netherlands | MTProto | 62 ms | 15:42 | [Connect](https://t.me/proxy?server=51.158.201.116&port=443&secret=dd083fe0c452e2407d835537872f097c54) |
+| 🇷🇺 Russia | MTProto · Fake TLS | 110 ms | 15:42 | [Connect](https://t.me/proxy?server=video.files-converter.sbs&port=443&secret=eecc6c38cca0e0e5c7ff707b294da56601766964656f2e66696c65732d636f6e7665727465722e736273) |
+| 🇳🇱 Netherlands | MTProto · Fake TLS | 130 ms | 15:41 | [Connect](https://t.me/proxy?server=ams2.tlgfast.com&port=443&secret=ee2a4905e52c0b5fa1b009ec835de0e9b6616d73322e746c67666173742e636f6d) |
+| 🇳🇱 Netherlands | MTProto | 55 ms | 15:45 | [Connect](https://t.me/proxy?server=72.56.94.135&port=9443&secret=58737358dee675be48618b79ece66f8c) |
+| 🇷🇺 Russia | MTProto · Fake TLS | 96 ms | 15:45 | [Connect](https://t.me/proxy?server=5.42.114.210&port=443&secret=ee853c6d9722a3789f8533cd9dd0baec1b7777772e617669746f2e7275) |
+| 🇧🇩 Bangladesh | MTProto · Fake TLS | 117 ms | 15:41 | [Connect](https://t.me/proxy?server=cdn.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665) |
+| 🇳🇱 Netherlands | MTProto | 52 ms | 15:44 | [Connect](https://t.me/proxy?server=51.158.202.129&port=443&secret=083fe0c452e2407d835537872f097c54) |
+| 🇫🇷 France | MTProto | 65 ms | 15:44 | [Connect](https://t.me/proxy?server=212.47.236.50&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e) |
+| 🇳🇱 Netherlands | MTProto | 52 ms | 15:44 | [Connect](https://t.me/proxy?server=51.158.201.123&port=443&secret=083fe0c452e2407d835537872f097c54) |
+| 🇳🇱 Netherlands | MTProto | 64 ms | 15:39 | [Connect](https://t.me/proxy?server=89.19.217.206&port=443&secret=44f63df50ec68c8fa7d7ea1347ef6ea4) |
+| 🇳🇱 Netherlands | MTProto | 92 ms | 15:45 | [Connect](https://t.me/proxy?server=51.158.187.113&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e) |
+| 🇳🇱 Netherlands | MTProto | 47 ms | 15:45 | [Connect](https://t.me/proxy?server=tg4.quki-hub.com&port=9443&secret=dd58737358dee675be48618b79ece66f8c) |
+| 🇳🇱 Netherlands | MTProto | 45 ms | 15:40 | [Connect](https://t.me/proxy?server=tg4.quki-hub.com&port=9443&secret=58737358dee675be48618b79ece66f8c) |
+| 🇺🇸 United States | MTProto | 85 ms | 15:45 | [Connect](https://t.me/proxy?server=172.65.172.190&port=8443&secret=79e344818749bd7ac519130220c25d09) |
+| 🇫🇷 France | MTProto | 65 ms | 15:53 | [Connect](https://t.me/proxy?server=free.tprox.net&port=443&secret=dd583de2881533667b60a718e9bf8049e9) |
+| 🇵🇱 Poland | MTProto | 63 ms | 15:45 | [Connect](https://t.me/proxy?server=tg.creds.vip&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e) |
+| 🇩🇪 Germany | MTProto | 58 ms | 15:39 | [Connect](https://t.me/proxy?server=64.226.89.190&port=8443&secret=7d2fae0d95baef4baf5ce6b747ed3954) |
+| 🇳🇱 Netherlands | MTProto · Fake TLS | 127 ms | 15:41 | [Connect](https://t.me/proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 153 ms | 15:45 | [Connect](https://t.me/proxy?server=95.85.229.133&port=8443&secret=ee41e92aedf3d52bd47aa08c1c8faedc3e7777772e796f74612e7275) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 96 ms | 15:45 | [Connect](https://t.me/proxy?server=this-is.fastnet-vpn.xyz&port=4443&secret=ee466f3ef394f7c682a47b604deda898ea746869732d69732e666173746e65742d76706e2e78797a) |
+| 🇩🇪 Germany | MTProto · Fake TLS | 159 ms | 15:45 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.cc&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
+| 🇳🇱 Netherlands | MTProto · Fake TLS | 142 ms | 15:44 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 212 ms | 15:45 | [Connect](https://t.me/proxy?server=harborwinter.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94686172626f7277696e7465722e7061706572746561706f742e636f6d) |
+| 🇩🇪 Germany | MTProto · Fake TLS | 181 ms | 15:45 | [Connect](https://t.me/proxy?server=cosmo.tealbriar.xyz&port=8443&secret=eed8e23b55798e53b64877d42e6ef94a3f706574726f766963682e7275) |
+| 🇺🇦 Ukraine | MTProto · Fake TLS | 357 ms | 15:45 | [Connect](https://t.me/proxy?server=tolera44.copperwren.click&port=8443&secret=ee24c8636b7e946779a023ee708370719b64726976652e676f6f676c652e636f6d) |
+| 🇺🇸 United States | MTProto · Fake TLS | 206 ms | 15:45 | [Connect](https://t.me/proxy?server=echo.mossharbor.xyz&port=8443&secret=eeb7008fec0a543bd06ecf04d350c23a8a64726976652e676f6f676c652e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 360 ms | 15:44 | [Connect](https://t.me/proxy?server=quartz.sorrelbay.xyz&port=8443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4786170692e6f7a6f6e2e7275) |
+| 🇩🇪 Germany | MTProto · Fake TLS | 153 ms | 15:45 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
+| 🇳🇱 Netherlands | MTProto · Fake TLS | 144 ms | 15:51 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c6172652e79617a7a616562616c73796164656c617470726f78792e6363) |
+| 🇮🇱 Israel | MTProto · Fake TLS | 227 ms | 15:51 | [Connect](https://t.me/proxy?server=sage.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94736167652e7061706572746561706f742e636f6d) |
+| 🇳🇱 Netherlands | MTProto · Fake TLS | 162 ms | 15:51 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e6363) |
+| 🇺🇸 United States | MTProto | 96 ms | 15:51 | [Connect](https://t.me/proxy?server=172.65.117.217&port=25565&secret=79e344818749bd7ac519130220c25d09) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 174 ms | 15:53 | [Connect](https://t.me/proxy?server=vega.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94766567612e7061706572746561706f742e636f6d) |
+| 🇺🇸 United States | MTProto · Fake TLS | 375 ms | 15:45 | [Connect](https://t.me/proxy?server=ec2-3-149-86-139.us-east-2.compute.amazonaws.com&port=8443&secret=ee7f19d4230173736615aca50d4a67aeaa7370656564746573742e6e6574) |
+| 🇳🇱 Netherlands | MTProto · Fake TLS | 137 ms | 15:51 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c6170726f78792e6363) |
+| 🇷🇺 Russia | MTProto · Fake TLS | 106 ms | 15:51 | [Connect](https://t.me/proxy?server=45.159.210.88&port=8443&secret=ee249ff03ce9d855dcbadbbd17e7fba3a879616e6465782e7275) |
+| 🇷🇺 Russia | MTProto · Fake TLS | 254 ms | 15:53 | [Connect](https://t.me/proxy?server=82.202.238.110&port=443&secret=eef006c9ff8ab93b0505b6179c8d4dba1079616e6465782e7275) |
+| 🇮🇱 Israel | MTProto · Fake TLS | 226 ms | 15:53 | [Connect](https://t.me/proxy?server=delta.ashwren.xyz&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f71656f7a6f6e2e7275) |
+| 🇩🇪 Germany | MTProto · Fake TLS | 239 ms | 15:53 | [Connect](https://t.me/proxy?server=jasper.lanternmoss.top&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
+| 🇺🇸 United States | MTProto · Fake TLS | 205 ms | 15:53 | [Connect](https://t.me/proxy?server=shield1.lanternmoss.top&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 235 ms | 15:53 | [Connect](https://t.me/proxy?server=raven.ashwren.xyz&port=8443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac706574726f766963682e7275) |
+| 🇺🇸 United States | MTProto · Fake TLS | 372 ms | 15:42 | [Connect](https://t.me/proxy?server=3.149.86.139&port=8443&secret=ee7f19d4230173736615aca50d4a67aeaa7370656564746573742e6e6574) |
+| 🇩🇪 Germany | MTProto · Fake TLS | 109 ms | 15:53 | [Connect](https://t.me/proxy?server=2.31.216.173&port=2525&secret=ee2e93e3cff9cc36c0d735b6a42495020a7777772e636c6f7564666c6172652e636f6d) |
+| 🇮🇱 Israel | MTProto · Fake TLS | 205 ms | 15:53 | [Connect](https://t.me/proxy?server=orbit.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946f726269742e7061706572746561706f742e636f6d) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 211 ms | 15:41 | [Connect](https://t.me/proxy?server=apollo.lanternmoss.top&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
+| 🇺🇸 United States | MTProto · Fake TLS | 260 ms | 15:37 | [Connect](https://t.me/proxy?server=pony78.ashwren.xyz&port=8443&secret=ee779e9f58a7841578350dfd6d464f46206f7a6f6e2e7275) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 193 ms | 15:40 | [Connect](https://t.me/proxy?server=crystal.lanternmoss.top&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
+| 🇺🇸 United States | MTProto · Fake TLS | 246 ms | 15:38 | [Connect](https://t.me/proxy?server=nymika69.mosswren.vip&port=8443&secret=ee219dc1aaf0a73a3838af26cd2f6245ee64726976652e676f6f676c652e636f6d) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 184 ms | 15:37 | [Connect](https://t.me/proxy?server=topaz.driftquill.click&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
+| 🇺🇦 Ukraine | MTProto · Fake TLS | 210 ms | 15:39 | [Connect](https://t.me/proxy?server=light.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c696768742e76656c76657477696e646f772e6363) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 230 ms | 15:39 | [Connect](https://t.me/proxy?server=poneny87.sorrelbay.xyz&port=8443&secret=eed9f17e3daed2eba291d36ea30d9aded8786170692e6f7a6f6e2e7275) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 303 ms | 15:39 | [Connect](https://t.me/proxy?server=apollo.hollowfern.sbs&port=8443&secret=ee3af44f54fb6bb24e664d38ffb1a7811964726976652e676f6f676c652e636f6d) |
+| 🇺🇦 Ukraine | MTProto · Fake TLS | 219 ms | 15:37 | [Connect](https://t.me/proxy?server=light.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946c696768742e7061706572746561706f742e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 311 ms | 15:37 | [Connect](https://t.me/proxy?server=rocket.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94726f636b65742e7061706572746561706f742e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 234 ms | 15:37 | [Connect](https://t.me/proxy?server=ion.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94696f6e2e7061706572746561706f742e636f6d) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 257 ms | 15:39 | [Connect](https://t.me/proxy?server=titan.driftquill.click&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d) |
+| 🇺🇸 United States | MTProto · Fake TLS | 233 ms | 15:39 | [Connect](https://t.me/proxy?server=shield2.velvetoak.work&port=8443&secret=ee3af44f54fb6bb24e664d38ffb1a7811964726976652e676f6f676c652e636f6d) |
+| 🇮🇱 Israel | MTProto · Fake TLS | 186 ms | 15:39 | [Connect](https://t.me/proxy?server=lunar.velvetoak.work&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b307777772e676f6f676c652e636f6d) |
+| 🇮🇱 Israel | MTProto · Fake TLS | 254 ms | 15:37 | [Connect](https://t.me/proxy?server=windraven.kelpmoor.xyz&port=8443&secret=ee827bb7e0257a090d747ba7dde413ab0562726f777365722e79616e6465782e7275) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 202 ms | 15:39 | [Connect](https://t.me/proxy?server=volt.velvetoak.work&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
+| 🇷🇺 Russia | MTProto · Fake TLS | 431 ms | 15:37 | [Connect](https://t.me/proxy?server=git.zhaopn.xyz&port=443&secret=ee22b3c977c97a3a27c585479d4952c0646769742e7a68616f706e2e78797a) |
+| 🇺🇸 United States | MTProto · Fake TLS | 192 ms | 15:40 | [Connect](https://t.me/proxy?server=noble.birchquay.xyz&port=8443&secret=ee1c0302da542b3dbfa43927dfa654feaf786170692e6f7a6f6e2e7275) |
+| 🇳🇱 Netherlands | MTProto · Fake TLS | 148 ms | 15:41 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a7a616562616c73796164656c617470726f78792e636f2e756b) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 219 ms | 15:37 | [Connect](https://t.me/proxy?server=stone.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9473746f6e652e7061706572746561706f742e636f6d) |
+| 🇳🇱 Netherlands | MTProto · Fake TLS | 142 ms | 15:37 | [Connect](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e63) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 223 ms | 15:37 | [Connect](https://t.me/proxy?server=bolt.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94626f6c742e7061706572746561706f742e636f6d) |
+| 🇺🇸 United States | MTProto · Fake TLS | 175 ms | 15:39 | [Connect](https://t.me/proxy?server=fresh.velvetoak.work&port=8443&secret=eee37d2ac00492bf7c77672c84a4a00c43786170692e6f7a6f6e2e7275) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 247 ms | 15:37 | [Connect](https://t.me/proxy?server=vector2.driftquill.click&port=8443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275) |
+| 🇳🇱 Netherlands | MTProto | 70 ms | 15:38 | [Connect](https://t.me/proxy?server=ams1.tlgfast.com&port=443&secret=083fe0c452e2407d835537872f097c54) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 219 ms | 15:51 | [Connect](https://t.me/proxy?server=bamboo.heronglade.space&port=443&secret=eeea1640a7b0b4eadad9281c30f4b42ca8706574726f766963682e7275) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 200 ms | 15:40 | [Connect](https://t.me/proxy?server=marble9.larchmere.xyz&port=8443&secret=eeb7008fec0a543bd06ecf04d350c23a8a64726976652e676f6f676c652e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 214 ms | 15:40 | [Connect](https://t.me/proxy?server=stone.driftquill.click&port=443&secret=ee3af44f54fb6bb24e664d38ffb1a78119786170692e6f7a6f6e2e7275) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 278 ms | 15:40 | [Connect](https://t.me/proxy?server=granite.hollowfern.sbs&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b307777772e676f6f676c652e636f6d) |
+| 🇺🇦 Ukraine | MTProto · Fake TLS | 181 ms | 15:39 | [Connect](https://t.me/proxy?server=valley.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9476616c6c65792e7061706572746561706f742e636f6d) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 281 ms | 15:37 | [Connect](https://t.me/proxy?server=grid.driftquill.click&port=8443&secret=ee3af44f54fb6bb24e664d38ffb1a7811964726976652e676f6f676c652e636f6d) |
+| 🇮🇱 Israel | MTProto · Fake TLS | 211 ms | 15:39 | [Connect](https://t.me/proxy?server=birch.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9462697263682e7061706572746561706f742e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 187 ms | 15:39 | [Connect](https://t.me/proxy?server=glacier.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94676c61636965722e7061706572746561706f742e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 183 ms | 15:45 | [Connect](https://t.me/proxy?server=cedarfig.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9463656461726669672e76656c76657477696e646f772e6363) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 295 ms | 15:45 | [Connect](https://t.me/proxy?server=kavilo33.sorrelbay.xyz&port=8443&secret=ee71184e2ac505ed5840dd5a00da3318f3786170692e6f7a6f6e2e7275) |
+| 🇩🇪 Germany | MTProto · Fake TLS | 212 ms | 15:39 | [Connect](https://t.me/proxy?server=vista.hollowfern.sbs&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d) |
+| 🇺🇸 United States | MTProto · Fake TLS | 335 ms | 15:39 | [Connect](https://t.me/proxy?server=pearl.lanternmoss.top&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b30786170692e6f7a6f6e2e7275) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 348 ms | 15:37 | [Connect](https://t.me/proxy?server=hawk.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c946861776b2e7061706572746561706f742e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 144 ms | 15:37 | [Connect](https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 183 ms | 15:39 | [Connect](https://t.me/proxy?server=jet.driftquill.click&port=8443&secret=ee845ff639d9f01634c9f1c4dfb079b29264726976652e676f6f676c652e636f6d) |
+| 🇷🇺 Russia | MTProto · Fake TLS | 144 ms | 15:42 | [Connect](https://t.me/proxy?server=194.67.65.203&port=443&secret=ee0c928886ffbc1501abee382d6e9306fc74672e6465767374616b652e7370616365) |
+| 🇩🇪 Germany | MTProto · Fake TLS | 245 ms | 15:39 | [Connect](https://t.me/proxy?server=swift.lite64.click&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b307777772e676f6f676c652e636f6d) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 201 ms | 15:40 | [Connect](https://t.me/proxy?server=cobalt.lite64.top&port=443&secret=ee2b6eb790d613a1725557ce33b9a87b307777772e676f6f676c652e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 209 ms | 15:39 | [Connect](https://t.me/proxy?server=alpha.hollowfern.sbs&port=8443&secret=eecb51da7ba45c88525a2598d2f5f53a5f786170692e6f7a6f6e2e7275) |
+| 🇺🇸 United States | MTProto · Fake TLS | 228 ms | 15:40 | [Connect](https://t.me/proxy?server=sage.copperwren.click&port=8443&secret=ee6e1557d9ae190a4e74ab4084d9cffd2264726976652e676f6f676c652e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 199 ms | 15:40 | [Connect](https://t.me/proxy?server=gladesail.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275) |
+| 🇺🇦 Ukraine | MTProto · Fake TLS | 278 ms | 15:39 | [Connect](https://t.me/proxy?server=ruby.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94727562792e76656c76657477696e646f772e6363) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 241 ms | 15:39 | [Connect](https://t.me/proxy?server=ion.lanternmoss.top&port=8443&secret=ee3af44f54fb6bb24e664d38ffb1a7811964726976652e676f6f676c652e636f6d) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 231 ms | 15:37 | [Connect](https://t.me/proxy?server=lotus.heronglade.space&port=8443&secret=ee69ddd419c3b2269c2959013a2265f734786170692e6f7a6f6e2e7275) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 244 ms | 15:39 | [Connect](https://t.me/proxy?server=stack.driftquill.click&port=8443&secret=eecb0a865fc8ad867218577c385baba8cb64726976652e676f6f676c652e636f6d) |
+| 🇫🇮 Finland | MTProto · Fake TLS | 375 ms | 15:39 | [Connect](https://t.me/proxy?server=maplecherry.heronglade.space&port=8443&secret=ee0b9d1429d658f24858b7e21f0f7a6871706574726f766963682e7275) |
+| 🇵🇱 Poland | MTProto · Fake TLS | 283 ms | 15:37 | [Connect](https://t.me/proxy?server=apollo.paperteapot.com&port=443&secret=eed09fb30e9ba945e3eb272875413c8c9461706f6c6c6f2e7061706572746561706f742e636f6d) |
 
 …and 400 more in [`proxies.txt`](proxies.txt) and on [tgproxy.pink](https://tgproxy.pink/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list).
 
