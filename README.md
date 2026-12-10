@@ -6,11 +6,13 @@ Working proxies for Telegram, **verified with a real connection to Telegram** an
 
 **Full list with filters, QR codes and setup guides → [tgproxy.pink](https://tgproxy.pink/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list)**
 
+🇷🇺 **Из России сайт открывается по адресу → [pinkproxy.uk](https://pinkproxy.uk/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=mirror)**
+
 - [Free MTProto proxies](https://tgproxy.pink/en/mtproto/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=mtproto) and [Fake TLS proxies](https://tgproxy.pink/en/fake-tls/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=fake_tls).
 - [WEB proxies for Telegram Desktop](https://tgproxy.pink/en/web/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=web).
 - [How the checks work](https://tgproxy.pink/en/about/?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=methodology) and [latest shortlist with check history](https://tgproxy.pink/proxy-list.json?utm_source=github&utm_medium=readme&utm_campaign=telegram-proxy-list&utm_content=json).
 
-_Updated 2026-12-10 10:07 UTC · 500 proxies from 14 countries · ping measured from Moscow_
+_Updated 2026-12-10 10:09 UTC · 500 proxies from 14 countries · ping measured from Moscow_
 
 ## How to connect
 
